@@ -1,0 +1,9 @@
+ASTER-9 / DISPATCH RECORD
+Source: Port dispatch recorder
+Incident date: 2025-11-06
+
+The Aster-9 convoy departed at 21:14 on 2025-11-06 from North Gate.
+The Aster-9 convoy carried 6 sealed crates.
+Mara Voss was at North Gate at 21:14 on 2025-11-06.
+The perimeter camera was operational.
+The dispatch entry was transcribed from the duty console after the incident.

@@ -1,0 +1,147 @@
+{
+  "seed": 1729,
+  "probes": 20,
+  "scope": "generated English templates with fresh entities/times/counts, 10 injections and 10 context controls; not general-language accuracy",
+  "tp": 10,
+  "fp": 0,
+  "fn": 0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "citation_validity": 1.0,
+  "valid_citations": 120,
+  "total_citations": 120,
+  "latency_ms": {
+    "median": 26.25,
+    "p95": 40.19
+  },
+  "latency_scope": "TestClient upload + extraction + database commit + fork + injection + analysis; excludes TCP/network and provider calls",
+  "ocr": {
+    "adapter": "windows-ocr",
+    "claims": 2,
+    "upload_latency_ms": 1083.89,
+    "image_reuse_detected": true
+  },
+  "cases": [
+    {
+      "seed_index": 0,
+      "expected": true,
+      "predicted": true,
+      "detected_pairs": 3
+    },
+    {
+      "seed_index": 1,
+      "expected": false,
+      "predicted": false,
+      "detected_pairs": 0
+    },
+    {
+      "seed_index": 2,
+      "expected": true,
+      "predicted": true,
+      "detected_pairs": 3
+    },
+    {
+      "seed_index": 3,
+      "expected": false,
+      "predicted": false,
+      "detected_pairs": 0
+    },
+    {
+      "seed_index": 4,
+      "expected": true,
+      "predicted": true,
+      "detected_pairs": 3
+    },
+    {
+      "seed_index": 5,
+      "expected": false,
+      "predicted": false,
+      "detected_pairs": 0
+    },
+    {
+      "seed_index": 6,
+      "expected": true,
+      "predicted": true,
+      "detected_pairs": 3
+    },
+    {
+      "seed_index": 7,
+      "expected": false,
+      "predicted": false,
+      "detected_pairs": 0
+    },
+    {
+      "seed_index": 8,
+      "expected": true,
+      "predicted": true,
+      "detected_pairs": 3
+    },
+    {
+      "seed_index": 9,
+      "expected": false,
+      "predicted": false,
+      "detected_pairs": 0
+    },
+    {
+      "seed_index": 10,
+      "expected": true,
+      "predicted": true,
+      "detected_pairs": 3
+    },
+    {
+      "seed_index": 11,
+      "expected": false,
+      "predicted": false,
+      "detected_pairs": 0
+    },
+    {
+      "seed_index": 12,
+      "expected": true,
+      "predicted": true,
+      "detected_pairs": 3
+    },
+    {
+      "seed_index": 13,
+      "expected": false,
+      "predicted": false,
+      "detected_pairs": 0
+    },
+    {
+      "seed_index": 14,
+      "expected": true,
+      "predicted": true,
+      "detected_pairs": 3
+    },
+    {
+      "seed_index": 15,
+      "expected": false,
+      "predicted": false,
+      "detected_pairs": 0
+    },
+    {
+      "seed_index": 16,
+      "expected": true,
+      "predicted": true,
+      "detected_pairs": 3
+    },
+    {
+      "seed_index": 17,
+      "expected": false,
+      "predicted": false,
+      "detected_pairs": 0
+    },
+    {
+      "seed_index": 18,
+      "expected": true,
+      "predicted": true,
+      "detected_pairs": 3
+    },
+    {
+      "seed_index": 19,
+      "expected": false,
+      "predicted": false,
+      "detected_pairs": 0
+    }
+  ],
+  "f1": 1.0
+}

@@ -1,0 +1,6 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "fastapi",
+  "buildCommand": "python build_models.py",
+  "functions": {"app.py": {"maxDuration": 300, "includeFiles": "{.stark-models,.vendor}/**"}}
+}

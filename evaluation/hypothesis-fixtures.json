@@ -1,0 +1,12 @@
+[
+ {"id":"paraphrased_support","evidence":"The alarm was activated by smoke.","hypothesis":"Smoke triggered the alarm.","relation":"supports"},
+ {"id":"negated_challenge","evidence":"Smoke did not trigger the alarm.","hypothesis":"Smoke triggered the alarm.","relation":"challenges"},
+ {"id":"identity_challenge","evidence":"The driver was Arjun Vale.","hypothesis":"The driver was Nira Solan.","relation":"challenges"},
+ {"id":"exact_support","evidence":"The driver was Nira Solan.","hypothesis":"The driver was Nira Solan.","relation":"supports"},
+ {"id":"quantity_support","evidence":"The courier carried 6 sealed crates.","hypothesis":"The courier carried 6 sealed crates.","relation":"supports"},
+ {"id":"different_entity_control","evidence":"The east hatch was closed.","hypothesis":"The west hatch was open.","relation":"context-different"},
+ {"id":"different_date_control","evidence":"The courier delivered the envelope on 2026-04-01.","hypothesis":"The courier never delivered the envelope on 2026-04-02.","relation":"context-different"},
+ {"id":"qualified_control","evidence":"The driver may have been Arjun Vale.","hypothesis":"The driver was Nira Solan.","relation":"unresolved"},
+ {"id":"neutral_additional_detail","evidence":"The courier delivered the envelope.","hypothesis":"The courier wore a blue jacket.","relation":"neutral"},
+ {"id":"compatible_subsets","evidence":"Some workers did not wear helmets.","hypothesis":"Some workers wore helmets.","relation":"context-different"}
+]

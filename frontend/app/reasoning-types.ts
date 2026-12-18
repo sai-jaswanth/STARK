@@ -1,0 +1,3 @@
+export type NLIScores={contradiction:number;entailment:number;neutral:number};
+export type NLIDiagnostics={available:boolean;enabled:boolean;model:string;revision:string;threshold:number;max_pairs:number;candidate_pairs:number;evaluated_pairs:number;truncated:boolean;errors:string[];method:string};
+export type Hypothesis={id:string;title:string;statement:string;origin:string;family_id:string;seed_claim_ids:string[];supporting_clusters:number;challenging_clusters:number;mixed_clusters:number;fragile:boolean;assessment:string;unresolved_question:string;coverage:{eligible_passages:number;evaluated_passages:number;passage_limit:number;truncated:boolean};relations:{claim_id:string;document_id:string;cluster_id:string;relation:string;method:string;scores:NLIScores|null}[]};

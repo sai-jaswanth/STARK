@@ -1,0 +1,22 @@
+[
+ {"id":"identity_new_names","a":"The pilot was Nira Solan.","b":"The pilot was Arjun Vale.","contradiction":true},
+ {"id":"universal_crossing","a":"No person entered the archive that evening.","b":"A guard entered the archive that evening.","contradiction":true},
+ {"id":"all_vs_exception","a":"All of the crates were sealed.","b":"One of the crates was unsealed.","contradiction":true},
+ {"id":"empty_vs_occupied","a":"The warehouse contained no people.","b":"Several workers were inside the warehouse.","contradiction":true},
+ {"id":"denied_vs_signed","a":"The inspector never signed the manifest.","b":"The inspector signed the manifest.","contradiction":true},
+ {"id":"destruction_vs_preservation","a":"The shipment was destroyed.","b":"The shipment was intact.","contradiction":true},
+ {"id":"permission","a":"Visitors were prohibited from entering the laboratory.","b":"Visitors were allowed to enter the laboratory.","contradiction":true},
+ {"id":"exclusive_cause","a":"The only cause of the alarm was smoke.","b":"The only cause of the alarm was an electrical fault.","contradiction":true},
+ {"id":"delivered_vs_never","a":"The courier delivered the envelope.","b":"The courier never delivered the envelope.","contradiction":true},
+ {"id":"absence_paraphrase","a":"The archive had no cameras.","b":"A camera was installed inside the archive.","contradiction":true},
+ {"id":"neutral_addition","a":"The courier delivered the envelope.","b":"The courier wore a blue jacket.","contradiction":false},
+ {"id":"entailing_alarm_paraphrase","a":"The alarm was activated by smoke.","b":"Smoke triggered the alarm.","contradiction":false},
+ {"id":"some_not_all","a":"Some workers wore helmets.","b":"Some workers did not wear helmets.","contradiction":false},
+ {"id":"belief_vs_fact","a":"The witness believed the door was locked.","b":"The door was open.","contradiction":false},
+ {"id":"conditional_vs_outcome","a":"If it rains, the floor will become wet.","b":"The floor was dry.","contradiction":false},
+ {"id":"different_named_people","a":"Mara Voss visited the archive.","b":"Elias Reed never visited the archive.","contradiction":false},
+ {"id":"dated_generic_control","a":"The courier delivered the envelope on 2026-04-01.","b":"The courier never delivered the envelope on 2026-04-02.","contradiction":false},
+ {"id":"modal_control","a":"The courier may have delivered the envelope.","b":"The courier never delivered the envelope.","contradiction":false},
+ {"id":"different_crates","a":"The red crate was damaged.","b":"The blue crate was intact.","contradiction":false},
+ {"id":"compatible_activities","a":"The inspector signed the manifest.","b":"The inspector inspected the cargo.","contradiction":false}
+]

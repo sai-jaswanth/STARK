@@ -1,0 +1,37 @@
+node_modules/
+.next/
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.env
+.env.*
+!.env.example
+.vercel/
+data/
+*.log
+test-results/
+playwright-report/
+*.tsbuildinfo
+hosted-test-results/
+.vendor/
+.stark-models/
+*.onnx
+*.safetensors
+*.pt
+*.pth
+*.pem
+*.key
+*.sqlite
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+.DS_Store
+Thumbs.db
+# Machine-specific and historical operational records.
+artifacts/runtime-verification.json
+artifacts/vercel-*.json
+# Curated screenshots live under docs/images.
+artifacts/*-desktop.png
+artifacts/*-mobile.png

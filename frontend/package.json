@@ -1,0 +1,6 @@
+{
+  "name": "stark-workspace", "version": "1.0.0", "private": true,
+  "scripts": {"dev":"next dev --webpack --hostname 127.0.0.1", "build":"next build --webpack", "start":"next start --hostname 0.0.0.0", "typecheck":"tsc --noEmit", "test:e2e":"playwright test"},
+  "dependencies": {"next":"^16.1.0", "react":"^19.2.0", "react-dom":"^19.2.0", "lucide-react":"^0.561.0"},
+  "devDependencies": {"typescript":"^5.9.3", "@types/react":"^19.2.0", "@types/react-dom":"^19.2.0", "@types/node":"^24.0.0", "@playwright/test":"^1.57.0"}
+}

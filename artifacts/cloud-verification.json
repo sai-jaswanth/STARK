@@ -1,0 +1,47 @@
+{
+  "verified_on": "2026-12-19",
+  "api": {
+    "api_url": "https://stark-forensics-api.vercel.app",
+    "health": {
+      "status": "ok",
+      "provider": {
+        "configured": false,
+        "model": null
+      },
+      "extraction": "local-rules",
+      "semantic_search": true,
+      "nli": {
+        "available": true,
+        "model": "cross-encoder/nli-MiniLM2-L6-H768",
+        "revision": "b95119ce93d3e065de6214e38cd4a97b0f2f2c6d",
+        "threshold": 0.85,
+        "max_pairs": 96,
+        "score_meaning": "uncalibrated NLI relation score, not truth probability"
+      },
+      "max_upload_bytes": 4194304,
+      "auth_required": false,
+      "version": "1.3.0"
+    },
+    "verified": {
+      "public_access_without_session": true,
+      "postgresql_backed_evidence": true,
+      "nli_identity_and_implicit_negation": true,
+      "persisted_hypotheses": true,
+      "laboratory_injection": true,
+      "exclusion_recomputation": true,
+      "original_hashes": true,
+      "linux_onnx_ocr": true,
+      "report_export": true
+    },
+    "workflow_seconds": 16.5,
+    "scope": "Actual HTTPS API workflow on Vercel with fictional evidence; not an accuracy benchmark."
+  },
+  "browser": {
+    "url": "https://stark-forensics.vercel.app",
+    "test": "fresh public access, no password or auth cookie, OCR upload, cited claim, hash-verified download and reload",
+    "passed": true,
+    "tests": 1,
+    "suite_seconds": 13.1
+  },
+  "scope": "Sanitized observed hosted verification; fictional evidence; no credentials, private evidence, or account identifiers."
+}

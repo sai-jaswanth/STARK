@@ -1,0 +1,120 @@
+{
+  "seed": 4027,
+  "probes": 12,
+  "tp": 6,
+  "fp": 0,
+  "fn": 0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "valid_citations": 24,
+  "total_citations": 24,
+  "citation_validity": 1.0,
+  "injection_latency_ms": {
+    "median": 35.11,
+    "p95": 824.44
+  },
+  "scope": "TestClient injection includes database, local NLI and hypothesis generation. First probe includes cold model loading; not TCP/network latency.",
+  "limitations": [
+    "Generated templates with fresh dock and parcel identifiers; not broad-language accuracy.",
+    "Evaluator annotations are not sent to the detector."
+  ],
+  "cases": [
+    {
+      "index": 0,
+      "expected": true,
+      "predicted": true,
+      "supporting_clusters": 1,
+      "challenging_clusters": 1,
+      "exclusion_recomputed": true
+    },
+    {
+      "index": 1,
+      "expected": false,
+      "predicted": false,
+      "supporting_clusters": 1,
+      "challenging_clusters": 0,
+      "exclusion_recomputed": true
+    },
+    {
+      "index": 2,
+      "expected": true,
+      "predicted": true,
+      "supporting_clusters": 1,
+      "challenging_clusters": 1,
+      "exclusion_recomputed": true
+    },
+    {
+      "index": 3,
+      "expected": false,
+      "predicted": false,
+      "supporting_clusters": 1,
+      "challenging_clusters": 0,
+      "exclusion_recomputed": true
+    },
+    {
+      "index": 4,
+      "expected": true,
+      "predicted": true,
+      "supporting_clusters": 1,
+      "challenging_clusters": 1,
+      "exclusion_recomputed": true
+    },
+    {
+      "index": 5,
+      "expected": false,
+      "predicted": false,
+      "supporting_clusters": 1,
+      "challenging_clusters": 0,
+      "exclusion_recomputed": true
+    },
+    {
+      "index": 6,
+      "expected": true,
+      "predicted": true,
+      "supporting_clusters": 1,
+      "challenging_clusters": 1,
+      "exclusion_recomputed": true
+    },
+    {
+      "index": 7,
+      "expected": false,
+      "predicted": false,
+      "supporting_clusters": 1,
+      "challenging_clusters": 0,
+      "exclusion_recomputed": true
+    },
+    {
+      "index": 8,
+      "expected": true,
+      "predicted": true,
+      "supporting_clusters": 1,
+      "challenging_clusters": 1,
+      "exclusion_recomputed": true
+    },
+    {
+      "index": 9,
+      "expected": false,
+      "predicted": false,
+      "supporting_clusters": 1,
+      "challenging_clusters": 0,
+      "exclusion_recomputed": true
+    },
+    {
+      "index": 10,
+      "expected": true,
+      "predicted": true,
+      "supporting_clusters": 1,
+      "challenging_clusters": 1,
+      "exclusion_recomputed": true
+    },
+    {
+      "index": 11,
+      "expected": false,
+      "predicted": false,
+      "supporting_clusters": 1,
+      "challenging_clusters": 0,
+      "exclusion_recomputed": true
+    }
+  ]
+}

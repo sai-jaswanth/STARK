@@ -1,0 +1,153 @@
+{
+  "model": {
+    "available": true,
+    "model": "cross-encoder/nli-MiniLM2-L6-H768",
+    "revision": "b95119ce93d3e065de6214e38cd4a97b0f2f2c6d",
+    "threshold": 0.85,
+    "max_pairs": 96,
+    "score_meaning": "uncalibrated NLI relation score, not truth probability"
+  },
+  "fixtures": 10,
+  "accuracy": 1.0,
+  "metrics": {
+    "supports": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "challenges": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "neutral": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "context-different": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "unresolved": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  },
+  "valid_citations": 10,
+  "total_citations": 10,
+  "citation_validity": 1.0,
+  "limitations": [
+    "Small development set; not general causal reasoning or independent validation.",
+    "Unretrieved or qualified evidence remains unresolved."
+  ],
+  "cases": [
+    {
+      "id": "paraphrased_support",
+      "expected": "supports",
+      "predicted": "supports",
+      "methods": [
+        "nli"
+      ],
+      "latency_ms": 761.05
+    },
+    {
+      "id": "negated_challenge",
+      "expected": "challenges",
+      "predicted": "challenges",
+      "methods": [
+        "nli"
+      ],
+      "latency_ms": 31.53
+    },
+    {
+      "id": "identity_challenge",
+      "expected": "challenges",
+      "predicted": "challenges",
+      "methods": [
+        "nli"
+      ],
+      "latency_ms": 31.07
+    },
+    {
+      "id": "exact_support",
+      "expected": "supports",
+      "predicted": "supports",
+      "methods": [
+        "exact-statement"
+      ],
+      "latency_ms": 10.47
+    },
+    {
+      "id": "quantity_support",
+      "expected": "supports",
+      "predicted": "supports",
+      "methods": [
+        "exact-statement"
+      ],
+      "latency_ms": 10.99
+    },
+    {
+      "id": "different_entity_control",
+      "expected": "context-different",
+      "predicted": "context-different",
+      "methods": [
+        "different-entity-or-property"
+      ],
+      "latency_ms": 9.5
+    },
+    {
+      "id": "different_date_control",
+      "expected": "context-different",
+      "predicted": "context-different",
+      "methods": [
+        "context-guard"
+      ],
+      "latency_ms": 9.76
+    },
+    {
+      "id": "qualified_control",
+      "expected": "unresolved",
+      "predicted": "unresolved",
+      "methods": [
+        "qualified-language"
+      ],
+      "latency_ms": 9.3
+    },
+    {
+      "id": "neutral_additional_detail",
+      "expected": "neutral",
+      "predicted": "neutral",
+      "methods": [
+        "nli"
+      ],
+      "latency_ms": 30.03
+    },
+    {
+      "id": "compatible_subsets",
+      "expected": "context-different",
+      "predicted": "context-different",
+      "methods": [
+        "context-guard"
+      ],
+      "latency_ms": 9.75
+    }
+  ]
+}

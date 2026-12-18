@@ -1,0 +1,642 @@
+{
+  "engine": "rules+nli",
+  "model": {
+    "available": true,
+    "model": "cross-encoder/nli-MiniLM2-L6-H768",
+    "revision": "b95119ce93d3e065de6214e38cd4a97b0f2f2c6d",
+    "threshold": 0.85,
+    "max_pairs": 96,
+    "score_meaning": "uncalibrated NLI relation score, not truth probability"
+  },
+  "model_load_ms": 740.13,
+  "dataset": "44 original English text pairs: original 24 development pairs plus 20 NLI challenges; not independent generalization validation",
+  "unit": "pair-level detection of a property conflict or guarded bidirectional NLI contradiction",
+  "tp": 21,
+  "fp": 0,
+  "fn": 1,
+  "tn": 22,
+  "precision": 1.0,
+  "recall": 0.9545,
+  "f1": 0.9767,
+  "citation_validity": 1.0,
+  "valid_citations": 102,
+  "total_citations": 102,
+  "latency_ms": {
+    "median": 0.343,
+    "p95": 24.699
+  },
+  "latency_scope": "in-process extraction + comparison, cold pair caches with model load measured separately; excludes HTTP, DB, OCR and hypotheses",
+  "original_hybrid": {
+    "tp": 12,
+    "fp": 0,
+    "fn": 0,
+    "tn": 12,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  },
+  "original_rules": {
+    "tp": 10,
+    "fp": 0,
+    "fn": 2,
+    "tn": 12,
+    "precision": 1.0,
+    "recall": 0.8333,
+    "f1": 0.9091
+  },
+  "challenge_hybrid": {
+    "tp": 9,
+    "fp": 0,
+    "fn": 1,
+    "tn": 10,
+    "precision": 1.0,
+    "recall": 0.9,
+    "f1": 0.9474
+  },
+  "challenge_rules": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 10,
+    "tn": 10,
+    "precision": 0,
+    "recall": 0.0,
+    "f1": 0
+  },
+  "limitations": [
+    "Development fixtures; context guards were improved after inspecting challenge failures. Not a blind external evaluation.",
+    "Exact citation validity does not measure interpretation correctness.",
+    "NLI scores are uncalibrated relation scores, not truth probabilities."
+  ],
+  "cases": [
+    {
+      "id": "time_shift",
+      "expected": true,
+      "predicted": true,
+      "rules_predicted": true,
+      "claims": 4,
+      "latency_ms": 3.118,
+      "methods": [
+        "normalized-property-rule"
+      ],
+      "unresolved_differences": 0,
+      "nli_pairs": 0,
+      "nli_errors": []
+    },
+    {
+      "id": "location_swap",
+      "expected": true,
+      "predicted": true,
+      "rules_predicted": true,
+      "claims": 4,
+      "latency_ms": 0.367,
+      "methods": [
+        "normalized-property-rule"
+      ],
+      "unresolved_differences": 0,
+      "nli_pairs": 0,
+      "nli_errors": []
+    },
+    {
+      "id": "quantity_shift",
+      "expected": true,
+      "predicted": true,
+      "rules_predicted": true,
+      "claims": 2,
+      "latency_ms": 0.237,
+      "methods": [
+        "normalized-property-rule"
+      ],
+      "unresolved_differences": 0,
+      "nli_pairs": 0,
+      "nli_errors": []
+    },
+    {
+      "id": "state_conflict",
+      "expected": true,
+      "predicted": true,
+      "rules_predicted": true,
+      "claims": 2,
+      "latency_ms": 0.207,
+      "methods": [
+        "normalized-property-rule"
+      ],
+      "unresolved_differences": 0,
+      "nli_pairs": 0,
+      "nli_errors": []
+    },
+    {
+      "id": "camera_conflict",
+      "expected": true,
+      "predicted": true,
+      "rules_predicted": true,
+      "claims": 2,
+      "latency_ms": 0.224,
+      "methods": [
+        "normalized-property-rule"
+      ],
+      "unresolved_differences": 0,
+      "nli_pairs": 0,
+      "nli_errors": []
+    },
+    {
+      "id": "person_location",
+      "expected": true,
+      "predicted": true,
+      "rules_predicted": true,
+      "claims": 2,
+      "latency_ms": 0.227,
+      "methods": [
+        "normalized-property-rule"
+      ],
+      "unresolved_differences": 0,
+      "nli_pairs": 0,
+      "nli_errors": []
+    },
+    {
+      "id": "arrival_shift",
+      "expected": true,
+      "predicted": true,
+      "rules_predicted": true,
+      "claims": 4,
+      "latency_ms": 0.285,
+      "methods": [
+        "normalized-property-rule"
+      ],
+      "unresolved_differences": 0,
+      "nli_pairs": 0,
+      "nli_errors": []
+    },
+    {
+      "id": "unknown_new_entity",
+      "expected": true,
+      "predicted": true,
+      "rules_predicted": true,
+      "claims": 2,
+      "latency_ms": 0.235,
+      "methods": [
+        "normalized-property-rule"
+      ],
+      "unresolved_differences": 0,
+      "nli_pairs": 0,
+      "nli_errors": []
+    },
+    {
+      "id": "held_quantity",
+      "expected": true,
+      "predicted": true,
+      "rules_predicted": true,
+      "claims": 2,
+      "latency_ms": 0.23,
+      "methods": [
+        "normalized-property-rule"
+      ],
+      "unresolved_differences": 0,
+      "nli_pairs": 0,
+      "nli_errors": []
+    },
+    {
+      "id": "negation",
+      "expected": true,
+      "predicted": true,
+      "rules_predicted": true,
+      "claims": 2,
+      "latency_ms": 0.204,
+      "methods": [
+        "normalized-property-rule"
+      ],
+      "unresolved_differences": 0,
+      "nli_pairs": 0,
+      "nli_errors": []
+    },
+    {
+      "id": "identity_paraphrase_limit",
+      "expected": true,
+      "predicted": true,
+      "rules_predicted": false,
+      "claims": 2,
+      "latency_ms": 31.469,
+      "methods": [
+        "nli"
+      ],
+      "unresolved_differences": 0,
+      "nli_pairs": 1,
+      "nli_errors": []
+    },
+    {
+      "id": "implicit_nli_limit",
+      "expected": true,
+      "predicted": true,
+      "rules_predicted": false,
+      "claims": 2,
+      "latency_ms": 25.545,
+      "methods": [
+        "nli"
+      ],
+      "unresolved_differences": 0,
+      "nli_pairs": 1,
+      "nli_errors": []
+    },
+    {
+      "id": "planned_vs_observed",
+      "expected": false,
+      "predicted": false,
+      "rules_predicted": false,
+      "claims": 4,
+      "latency_ms": 0.529,
+      "methods": [],
+      "unresolved_differences": 0,
+      "nli_pairs": 0,
+      "nli_errors": []
+    },
+    {
+      "id": "different_days",
+      "expected": false,
+      "predicted": false,
+      "rules_predicted": false,
+      "claims": 4,
+      "latency_ms": 0.262,
+      "methods": [],
+      "unresolved_differences": 0,
+      "nli_pairs": 0,
+      "nli_errors": []
+    },
+    {
+      "id": "different_people",
+      "expected": false,
+      "predicted": false,
+      "rules_predicted": false,
+      "claims": 2,
+      "latency_ms": 0.301,
+      "methods": [],
+      "unresolved_differences": 0,
+      "nli_pairs": 0,
+      "nli_errors": []
+    },
+    {
+      "id": "different_person_times",
+      "expected": false,
+      "predicted": false,
+      "rules_predicted": false,
+      "claims": 2,
+      "latency_ms": 0.398,
+      "methods": [],
+      "unresolved_differences": 0,
+      "nli_pairs": 0,
+      "nli_errors": []
+    },
+    {
+      "id": "departure_vs_arrival",
+      "expected": false,
+      "predicted": false,
+      "rules_predicted": false,
+      "claims": 4,
+      "latency_ms": 0.267,
+      "methods": [],
+      "unresolved_differences": 0,
+      "nli_pairs": 0,
+      "nli_errors": []
+    },
+    {
+      "id": "approximate_control",
+      "expected": false,
+      "predicted": false,
+      "rules_predicted": false,
+      "claims": 2,
+      "latency_ms": 0.319,
+      "methods": [],
+      "unresolved_differences": 1,
+      "nli_pairs": 0,
+      "nli_errors": []
+    },
+    {
+      "id": "units_control",
+      "expected": false,
+      "predicted": false,
+      "rules_predicted": false,
+      "claims": 2,
+      "latency_ms": 0.207,
+      "methods": [],
+      "unresolved_differences": 0,
+      "nli_pairs": 0,
+      "nli_errors": []
+    },
+    {
+      "id": "identical_control",
+      "expected": false,
+      "predicted": false,
+      "rules_predicted": false,
+      "claims": 4,
+      "latency_ms": 0.235,
+      "methods": [],
+      "unresolved_differences": 0,
+      "nli_pairs": 0,
+      "nli_errors": []
+    },
+    {
+      "id": "case_normalization",
+      "expected": false,
+      "predicted": false,
+      "rules_predicted": false,
+      "claims": 2,
+      "latency_ms": 0.202,
+      "methods": [],
+      "unresolved_differences": 0,
+      "nli_pairs": 0,
+      "nli_errors": []
+    },
+    {
+      "id": "unrelated_states",
+      "expected": false,
+      "predicted": false,
+      "rules_predicted": false,
+      "claims": 2,
+      "latency_ms": 0.213,
+      "methods": [],
+      "unresolved_differences": 0,
+      "nli_pairs": 0,
+      "nli_errors": []
+    },
+    {
+      "id": "am_pm_equivalence",
+      "expected": false,
+      "predicted": false,
+      "rules_predicted": false,
+      "claims": 2,
+      "latency_ms": 0.224,
+      "methods": [],
+      "unresolved_differences": 0,
+      "nli_pairs": 0,
+      "nli_errors": []
+    },
+    {
+      "id": "state_equivalence_limit",
+      "expected": false,
+      "predicted": false,
+      "rules_predicted": false,
+      "claims": 2,
+      "latency_ms": 0.223,
+      "methods": [],
+      "unresolved_differences": 0,
+      "nli_pairs": 0,
+      "nli_errors": []
+    },
+    {
+      "id": "identity_new_names",
+      "expected": true,
+      "predicted": true,
+      "rules_predicted": false,
+      "claims": 2,
+      "latency_ms": 20.645,
+      "methods": [
+        "nli"
+      ],
+      "unresolved_differences": 0,
+      "nli_pairs": 1,
+      "nli_errors": []
+    },
+    {
+      "id": "universal_crossing",
+      "expected": true,
+      "predicted": true,
+      "rules_predicted": false,
+      "claims": 2,
+      "latency_ms": 21.004,
+      "methods": [
+        "nli"
+      ],
+      "unresolved_differences": 0,
+      "nli_pairs": 1,
+      "nli_errors": []
+    },
+    {
+      "id": "all_vs_exception",
+      "expected": true,
+      "predicted": false,
+      "rules_predicted": false,
+      "claims": 2,
+      "latency_ms": 21.89,
+      "methods": [],
+      "unresolved_differences": 1,
+      "nli_pairs": 1,
+      "nli_errors": []
+    },
+    {
+      "id": "empty_vs_occupied",
+      "expected": true,
+      "predicted": true,
+      "rules_predicted": false,
+      "claims": 2,
+      "latency_ms": 20.435,
+      "methods": [
+        "nli"
+      ],
+      "unresolved_differences": 0,
+      "nli_pairs": 1,
+      "nli_errors": []
+    },
+    {
+      "id": "denied_vs_signed",
+      "expected": true,
+      "predicted": true,
+      "rules_predicted": false,
+      "claims": 2,
+      "latency_ms": 17.96,
+      "methods": [
+        "nli"
+      ],
+      "unresolved_differences": 0,
+      "nli_pairs": 1,
+      "nli_errors": []
+    },
+    {
+      "id": "destruction_vs_preservation",
+      "expected": true,
+      "predicted": true,
+      "rules_predicted": false,
+      "claims": 2,
+      "latency_ms": 15.349,
+      "methods": [
+        "nli"
+      ],
+      "unresolved_differences": 0,
+      "nli_pairs": 1,
+      "nli_errors": []
+    },
+    {
+      "id": "permission",
+      "expected": true,
+      "predicted": true,
+      "rules_predicted": false,
+      "claims": 2,
+      "latency_ms": 24.525,
+      "methods": [
+        "nli"
+      ],
+      "unresolved_differences": 0,
+      "nli_pairs": 1,
+      "nli_errors": []
+    },
+    {
+      "id": "exclusive_cause",
+      "expected": true,
+      "predicted": true,
+      "rules_predicted": false,
+      "claims": 2,
+      "latency_ms": 24.699,
+      "methods": [
+        "nli"
+      ],
+      "unresolved_differences": 0,
+      "nli_pairs": 1,
+      "nli_errors": []
+    },
+    {
+      "id": "delivered_vs_never",
+      "expected": true,
+      "predicted": true,
+      "rules_predicted": false,
+      "claims": 2,
+      "latency_ms": 22.3,
+      "methods": [
+        "nli"
+      ],
+      "unresolved_differences": 0,
+      "nli_pairs": 1,
+      "nli_errors": []
+    },
+    {
+      "id": "absence_paraphrase",
+      "expected": true,
+      "predicted": true,
+      "rules_predicted": false,
+      "claims": 2,
+      "latency_ms": 23.777,
+      "methods": [
+        "nli"
+      ],
+      "unresolved_differences": 0,
+      "nli_pairs": 1,
+      "nli_errors": []
+    },
+    {
+      "id": "neutral_addition",
+      "expected": false,
+      "predicted": false,
+      "rules_predicted": false,
+      "claims": 2,
+      "latency_ms": 18.9,
+      "methods": [],
+      "unresolved_differences": 0,
+      "nli_pairs": 1,
+      "nli_errors": []
+    },
+    {
+      "id": "entailing_alarm_paraphrase",
+      "expected": false,
+      "predicted": false,
+      "rules_predicted": false,
+      "claims": 2,
+      "latency_ms": 20.133,
+      "methods": [],
+      "unresolved_differences": 0,
+      "nli_pairs": 1,
+      "nli_errors": []
+    },
+    {
+      "id": "some_not_all",
+      "expected": false,
+      "predicted": false,
+      "rules_predicted": false,
+      "claims": 2,
+      "latency_ms": 0.297,
+      "methods": [],
+      "unresolved_differences": 0,
+      "nli_pairs": 0,
+      "nli_errors": []
+    },
+    {
+      "id": "belief_vs_fact",
+      "expected": false,
+      "predicted": false,
+      "rules_predicted": false,
+      "claims": 2,
+      "latency_ms": 18.638,
+      "methods": [],
+      "unresolved_differences": 1,
+      "nli_pairs": 1,
+      "nli_errors": []
+    },
+    {
+      "id": "conditional_vs_outcome",
+      "expected": false,
+      "predicted": false,
+      "rules_predicted": false,
+      "claims": 2,
+      "latency_ms": 20.127,
+      "methods": [],
+      "unresolved_differences": 1,
+      "nli_pairs": 1,
+      "nli_errors": []
+    },
+    {
+      "id": "different_named_people",
+      "expected": false,
+      "predicted": false,
+      "rules_predicted": false,
+      "claims": 2,
+      "latency_ms": 0.453,
+      "methods": [],
+      "unresolved_differences": 0,
+      "nli_pairs": 0,
+      "nli_errors": []
+    },
+    {
+      "id": "dated_generic_control",
+      "expected": false,
+      "predicted": false,
+      "rules_predicted": false,
+      "claims": 2,
+      "latency_ms": 0.314,
+      "methods": [],
+      "unresolved_differences": 0,
+      "nli_pairs": 0,
+      "nli_errors": []
+    },
+    {
+      "id": "modal_control",
+      "expected": false,
+      "predicted": false,
+      "rules_predicted": false,
+      "claims": 2,
+      "latency_ms": 0.281,
+      "methods": [],
+      "unresolved_differences": 1,
+      "nli_pairs": 0,
+      "nli_errors": []
+    },
+    {
+      "id": "different_crates",
+      "expected": false,
+      "predicted": false,
+      "rules_predicted": false,
+      "claims": 2,
+      "latency_ms": 0.221,
+      "methods": [],
+      "unresolved_differences": 0,
+      "nli_pairs": 0,
+      "nli_errors": []
+    },
+    {
+      "id": "compatible_activities",
+      "expected": false,
+      "predicted": false,
+      "rules_predicted": false,
+      "claims": 2,
+      "latency_ms": 18.497,
+      "methods": [],
+      "unresolved_differences": 0,
+      "nli_pairs": 1,
+      "nli_errors": []
+    }
+  ]
+}

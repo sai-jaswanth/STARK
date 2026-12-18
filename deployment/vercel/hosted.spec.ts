@@ -1,0 +1,32 @@
+import {test,expect} from '@playwright/test';
+import {readFile} from 'node:fs/promises';
+import {createHash} from 'node:crypto';
+
+test('public hosted workspace, portable OCR and durable original download',async({page,context})=>{
+ const failures:string[]=[];page.on('pageerror',e=>failures.push(e.message));
+ const libraryResponse=page.waitForResponse(r=>new URL(r.url()).pathname==='/api/cases'&&r.request().method()==='GET');
+ await page.goto('/',{waitUntil:'domcontentloaded'});
+ expect((await libraryResponse).status()).toBe(200);
+ await expect(page.getByRole('dialog',{name:'Unlock workspace'})).toHaveCount(0);
+ await expect(page.getByLabel('Workspace password')).toHaveCount(0);
+ expect((await context.cookies()).find(c=>c.name==='stark_session')).toBeUndefined();
+ await page.getByRole('button',{name:'Create a new investigation',exact:true}).click();
+ await page.getByPlaceholder('Name the investigation').fill('Public deployment verification');
+ await page.getByRole('button',{name:'Create investigation',exact:true}).last().click();
+ await expect(page.getByRole('heading',{name:'Public deployment verification',exact:true})).toBeVisible();
+ await page.getByRole('button',{name:'Add evidence',exact:true}).click();
+ const original=await readFile(process.env.STARK_TEST_IMAGE!);
+ await page.locator('input[type=file]').setInputFiles({name:'gate-note.png',mimeType:'image/png',buffer:original});
+ await expect(page.getByRole('dialog')).not.toBeVisible();
+ await page.getByRole('button',{name:'Evidence vault',exact:true}).click();
+ await page.locator('.file-link').filter({hasText:'gate-note.png'}).click();
+ await expect(page.locator('.drawer-meta')).toContainText('rapidocr-onnx');
+ await expect(page.locator('.dna-claim').first()).toContainText('21:14');
+ const [download]=await Promise.all([page.waitForEvent('download'),page.getByRole('link',{name:'Download original evidence'}).click()]);
+ const bytes=await readFile((await download.path())!);
+ expect(createHash('sha256').update(bytes).digest('hex')).toBe(createHash('sha256').update(original).digest('hex'));
+ await page.reload({waitUntil:'domcontentloaded'});
+ await expect(page.getByRole('dialog',{name:'Unlock workspace'})).toHaveCount(0);
+ await expect(page.getByRole('heading',{name:'Public deployment verification',exact:true})).toBeVisible();
+ expect(failures).toEqual([]);
+});
