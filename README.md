@@ -229,6 +229,7 @@ The benchmark contains **44 English development pairs**: the original 24 plus 20
 - **12** seeded NLI API probes: 6/6 positives detected, 0/6 false positives, 24/24 valid citations.
 - **20** generated property API probes: 10/10 positives detected, 0/10 false positives, 120/120 valid citations.
 - Verified delivery includes **28 backend tests**, **3 local browser workflows**, TypeScript and production builds, plus a separate **public hosted browser workflow** and real HTTPS API verification on Vercel.
+- The complete [GitHub Actions run on Ubuntu](https://github.com/sai-jaswanth/STARK/actions/runs/50388511152) also passes with real models, portable OCR, all evaluation runners, and Chromium workflows against the production build.
 
 These are small development fixtures, **not blind external validation or general-world accuracy**. Guards were refined after inspecting challenge failures. One all-versus-one quantifier case remains a false negative because directional NLI scores disagree. Citation validity measures span resolution, not interpretation correctness. NLI scores are uncalibrated relation scores.
 

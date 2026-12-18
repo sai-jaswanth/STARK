@@ -1,6 +1,7 @@
 // Capture the actual public fictional case without changing shared evidence.
 import {createRequire} from 'node:module';
 import {mkdir} from 'node:fs/promises';
+import {fileURLToPath} from 'node:url';
 const require=createRequire(new URL('../frontend/package.json',import.meta.url));
 const {chromium}=require('playwright');
 const base=process.env.STARK_SCREENSHOT_URL||'https://stark-forensics.vercel.app';
@@ -20,7 +21,7 @@ try {
   await mkdir(output,{recursive:true});
   for(const [view,file] of [['Overview','command-center.png'],['Hypotheses','hypotheses.png'],['Truth graph','truth-graph.png']]) {
     await page.getByRole('button',{name:view,exact:true}).click();
-    await page.screenshot({path:new URL(file,output).pathname.replace(/^\/(\w:)/,'$1'),animations:'disabled'});
+    await page.screenshot({path:fileURLToPath(new URL(file,output)),animations:'disabled'});
   }
   console.log('Captured three read-only screenshots from the public fictional case.');
 } finally {await browser.close();}

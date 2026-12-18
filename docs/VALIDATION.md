@@ -12,6 +12,7 @@ STARK runs real local ONNX NLI and persisted competing-hypothesis analysis. No e
 | OCR / originals | Windows OCR, Linux portable ONNX OCR, image reuse, immutable original downloads and hash validation verified |
 | Hosted API | Actual Vercel HTTPS workflow passes without credentials: PostgreSQL originals, NLI, hypotheses, lab injections, exclusions, OCR, hashes, report export |
 | Hosted browser | 1 fresh-browser workflow passes: public access, no password form or session cookie, OCR upload, cited time claim, original SHA-256, reload |
+| GitHub Actions / Ubuntu | [Complete CI run passed](https://github.com/sai-jaswanth/STARK/actions/runs/50388511152): real models, headless ONNX OCR, backend tests, all evaluations, TypeScript, production build, and Chromium workflows |
 
 The sanitized [cloud verification record](../artifacts/cloud-verification.json) retains observed results without credentials or operational account identifiers. Hosted workflow duration is one smoke-test measurement, not a latency benchmark.
 

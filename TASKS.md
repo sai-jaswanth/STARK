@@ -21,7 +21,8 @@
 - [x] Actual workspace screenshots and downloadable fictional Aster-9 evidence.
 - [x] Contribution guide, third-party notices, editor settings, and exclusions for secrets, local evidence, models, caches, and operational records.
 - [x] Ubuntu CI definition for actual models/OCR, backend tests, evaluations, TypeScript, production build, and browser workflows.
-- [ ] Publish the clean source repository and verify its first GitHub Actions run.
+- [x] Publish the clean source repository at [sai-jaswanth/STARK](https://github.com/sai-jaswanth/STARK).
+- [x] Pass the first complete [GitHub Actions run](https://github.com/sai-jaswanth/STARK/actions/runs/50388511152) on Ubuntu: actual models/OCR, backend tests, all evaluation runners, TypeScript, production build, and Chromium browser workflows.
 
 ## Known limitations
 
